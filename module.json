@@ -1,0 +1,95 @@
+{
+  "module_id": "freebird.configuration-extensions.finrep",
+  "module_type": "configuration",
+  "artefacts": [
+    {
+      "source_file": "artefacts/derivation_files/derivation_config.csv",
+      "output_file": "artefacts/derivation_files/derivation_config.csv",
+      "artefact_type": "configuration_csv",
+      "semantic_type": "configuration_derivation_config",
+      "row_selector": "rows freebird.configuration.finrep lacks",
+      "sha256": "4390d87c44a199225022ef763bee7b2c0ce6a2425ab2ffc31ce97237ce09f930"
+    },
+    {
+      "source_file": "artefacts/joins_configuration/in_scope_reports_FINREP_REF.csv",
+      "output_file": "artefacts/joins_configuration/in_scope_reports_FINREP_REF.csv",
+      "artefact_type": "configuration_csv",
+      "semantic_type": "configuration_in_scope_reports_finrep_ref",
+      "row_selector": "rows freebird.configuration.finrep lacks",
+      "sha256": "2cc233a4423f51d422e4de7a42a17557343c588f84e437f4476d539227d54827"
+    },
+    {
+      "source_file": "artefacts/joins_configuration/join_for_cell_sums_FINREP_REF.csv",
+      "output_file": "artefacts/joins_configuration/join_for_cell_sums_FINREP_REF.csv",
+      "artefact_type": "configuration_csv",
+      "semantic_type": "configuration_join_for_cell_sums_finrep_ref",
+      "row_selector": "rows freebird.configuration.finrep lacks",
+      "sha256": "ae90a6b108d45abcb1306359e919c7395fb9fc142f2aa0a2b5c6cf47bfbb251e"
+    },
+    {
+      "source_file": "artefacts/joins_configuration/join_for_member_links_FINREP_REF.csv",
+      "output_file": "artefacts/joins_configuration/join_for_member_links_FINREP_REF.csv",
+      "artefact_type": "configuration_csv",
+      "semantic_type": "configuration_join_for_member_links_finrep_ref",
+      "row_selector": "rows freebird.configuration.finrep lacks",
+      "sha256": "f4df0f0e96645ba3a73c0e1e5c66f759629a99d5f25e91b7c6d965fd946cd7b6"
+    },
+    {
+      "source_file": "artefacts/joins_configuration/join_for_product_il_definitions_FINREP_REF.csv",
+      "output_file": "artefacts/joins_configuration/join_for_product_il_definitions_FINREP_REF.csv",
+      "artefact_type": "configuration_csv",
+      "semantic_type": "configuration_join_for_product_il_definitions_finrep_ref",
+      "row_selector": "rows freebird.configuration.finrep lacks",
+      "sha256": "09038721f4e31074c98ab89db6d9d6ad62b280c09ba97bf84599e4e433eae8bb"
+    },
+    {
+      "source_file": "artefacts/joins_configuration/join_for_product_read_by_category_FINREP_REF.csv",
+      "output_file": "artefacts/joins_configuration/join_for_product_read_by_category_FINREP_REF.csv",
+      "artefact_type": "configuration_csv",
+      "semantic_type": "configuration_join_for_product_read_by_category_finrep_ref",
+      "row_selector": "rows freebird.configuration.finrep lacks",
+      "sha256": "adffbf4dddfe5f986fec538aa18edbda7930838039506c54791a2da6e8b67112"
+    },
+    {
+      "source_file": "artefacts/joins_configuration/join_for_product_reports_FINREP_REF.csv",
+      "output_file": "artefacts/joins_configuration/join_for_product_reports_FINREP_REF.csv",
+      "artefact_type": "configuration_csv",
+      "semantic_type": "configuration_join_for_product_reports_finrep_ref",
+      "row_selector": "rows freebird.configuration.finrep lacks",
+      "sha256": "b2317e4237e244f683e0051dbac9f079ffb0c810d506eb3c6b82478f9da8701c"
+    },
+    {
+      "source_file": "artefacts/joins_configuration/join_for_product_to_reference_category_FINREP_REF.csv",
+      "output_file": "artefacts/joins_configuration/join_for_product_to_reference_category_FINREP_REF.csv",
+      "artefact_type": "configuration_csv",
+      "semantic_type": "configuration_join_for_product_to_reference_category_finrep_ref",
+      "row_selector": "rows freebird.configuration.finrep lacks",
+      "sha256": "a535e84b789103613ed163084822fe35e8906b70f95f3c0789519443b0789fc2"
+    }
+  ],
+  "notes": [
+    "What this release adds to freebird.configuration.finrep, which stay as published."
+  ],
+  "artefact_paths": "module",
+  "dependency_types": {
+    "derived_from": [],
+    "references": [
+      "freebird.configuration.finrep"
+    ]
+  },
+  "version": "v1.3.0",
+  "dependency_versions": {
+    "freebird.configuration.finrep": "v1.3.0"
+  },
+  "repository_source": {
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.configuration-extensions.finrep",
+    "branch": "v1.3.0",
+    "path": "."
+  },
+  "extracted_from": {
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.workspace.finrep-all",
+    "branch": "main",
+    "commit": "d4c647d528d5ed63bc58ab8df835f6524355a42e",
+    "path": "modules/freebird.configuration.finrep"
+  }
+}
